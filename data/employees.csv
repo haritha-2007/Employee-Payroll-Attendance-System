@@ -1,0 +1,4 @@
+employeeId,name,department,designation,status,employmentType,monthlySalary,hourlyRate,hoursPerDay
+121,haritha shree,developer,analyst,ACTIVE,FULL_TIME,45000,,
+E001,Aarav Sharma,Engineering,Software Engineer,ACTIVE,FULL_TIME,60000,,
+E002,Meera Iyer,Operations,Support Associate,ACTIVE,HOURLY,,500,8
