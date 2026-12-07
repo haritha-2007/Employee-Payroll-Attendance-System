@@ -124,4 +124,24 @@ The application opens on the dashboard with summary cards and recent attendance.
 
 ## Screenshots
 
-Add screenshots of the running Swing dashboard here after capturing them in VS Code.
+## Screenshots
+
+### 1. Dashboard
+Displays employee statistics, attendance summary, and monthly payroll information.
+
+![Dashboard](screenshots/dashboard.png)
+
+### 2. Employee Management
+Displays employee records and management options.
+
+![Employee Management](screenshots/employees.png)
+
+### 3. Attendance Management
+Displays employee attendance records.
+
+![Attendance Management](screenshots/attendance.png)
+
+### 4. Payroll Management
+Displays salary details, tax deductions, attendance penalties, and net pay.
+
+![Payroll Management](screenshots/payroll.png)
